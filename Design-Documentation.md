@@ -1,4 +1,6 @@
-# Design Document
+## Document Revision History
+
+ver 1.0 2023-10-08 initial
 
 ## Design&Planning
 
