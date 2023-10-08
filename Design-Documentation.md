@@ -423,5 +423,32 @@ ver 1.0 2023-10-08 initial
 - Test Driven Development w/ Unit Tests.
     - Coverage Goal: 80%
 - Functional Test
+- Testing Framework:
+  - Android: JUnit, Espresso
+  - Backend, AI: pytest
 - Acceptance & Integration Testing
-    - List the 5 user stories.
+1. As an infrequent reader, I want to read a summary of the content in the book up to the part I read, so that I can recall what I read last time.
+    - User Acceptance Criteria
+        - (Given) The user already logged-in, have some books in “My Library”, and have read some parts of the book.
+        - (When) the user asks for the summary of the book.
+        - (Then) the summary is generated for the user.
+2. As a user trying to learn English, I want to take a quiz on what I've read, so that I can check if I remember the content in the book and make sure I’ve read it correctly.
+    - User Acceptance Criteria
+        - (Given) The user already logged-in, have some books in “My Library”, and have read some parts of the book.
+        - (When) the user asks for the quiz.
+        - (Then) the quiz is generated for the user.
+3. As an e-book owner, I want to upload my e-book to the application, so that I can read it with the application.
+    - User Acceptance Criteria
+        - (Given) The user already logged-in and have an e-book(.txt file) in the mobile phone.
+        - (When) the user uploads the txt file.
+        - (Then) application shows his or her own e-book on the “My Library” page.
+4. As a reader with poor vision, I want to dynamically change the font size, so that I can make it easier to read.
+    - User Acceptance Criteria
+        - (Given) a reader with bad eyesight that wishes to read their text file in a certain font with a larger text size,
+        - (When) the user clicks setting button and changes the font size
+        - (Then) the book is shown with larger font
+5. As a reader on public transport, I want to read an e-book on an application, so that I can read books on the go.
+    - User Acceptance Criteria
+        - (Given) The user already logged-in, have some books in “My Library”
+        - (When) the user opens a book
+        - (Then) book is shown without missing pages or rendering issues.
