@@ -4,7 +4,7 @@
 
 ### System Architecture
 
-![‎SysArch.‎001.jpeg](Design%20Document%201767f0aa0e734ac3b9f1b3b2ac840ff6/SysArch.001.jpeg)
+![SysArch 001](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/ec4b9c98-1102-4b0d-825b-164f7f147533)
 
 - Frontend
     - Android(kotlin)
@@ -34,15 +34,14 @@
 
 ### Frontend
 
-![Frontend Class Diagram.drawio.png](Design%20Document%201767f0aa0e734ac3b9f1b3b2ac840ff6/Frontend_Class_Diagram.drawio.png)
+![Frontend_Class_Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/a63d5465-c8c2-4c01-90bb-b21e4c824eb6)
 
 ### Backend
 
-![Backend Class Diagram.drawio (1).png](Design%20Document%201767f0aa0e734ac3b9f1b3b2ac840ff6/Backend_Class_Diagram.drawio_(1).png)
+![Backend_Class_Diagram drawio_(1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/d88f050e-4518-4428-ac36-72acf7de9069)
 
 ### DB Scheme
-
-![Untitled](Design%20Document%201767f0aa0e734ac3b9f1b3b2ac840ff6/Untitled.png)
+![Untitled](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/babe57c9-f367-479a-924c-437e50b1a1a5)
 
 ## Implementation Details
 
