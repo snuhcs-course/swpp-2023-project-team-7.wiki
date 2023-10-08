@@ -2,7 +2,7 @@
 
 ver 1.0 2023-10-08 initial
 
-## Design&Planning
+## System Design
 
 ### System Architecture
 
@@ -15,7 +15,7 @@ ver 1.0 2023-10-08 initial
 - AI Server
     - Generative Large Language Models
 
-### Functionality and Requirements
+#### Functionality and Requirements
 
 1. Basic Viewer
     - work like a standard e-book
@@ -31,22 +31,22 @@ ver 1.0 2023-10-08 initial
     - Login, Register
     - Setting: Font, Line weight, etc.
 
-## Class Diagrams and Data Models
+### Class Diagrams and Data Models
 
-### Frontend
+#### Frontend
 
 ![Frontend_Class_Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/a63d5465-c8c2-4c01-90bb-b21e4c824eb6)
 
-### Backend
+#### Backend
 
 ![Backend_Class_Diagram drawio_(1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/d88f050e-4518-4428-ac36-72acf7de9069)
 
 ### DB Scheme
 ![Untitled](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/babe57c9-f367-479a-924c-437e50b1a1a5)
 
-## Implementation Details
+### Implementation Details
 
-### Frontend
+#### Frontend
 
 - Book List Page (main page)
     - Navigate to book viewer
@@ -65,7 +65,7 @@ ver 1.0 2023-10-08 initial
 - Onboarding Page
     - Description of our app
 
-### Backend & AI Server
+#### Backend & AI Server
 
 - User
     - /signin
@@ -420,13 +420,16 @@ ver 1.0 2023-10-08 initial
 
 ## Testing Plan
 
+### Unit Testing & Integration Testing
+
 - Test Driven Development w/ Unit Tests.
     - Coverage Goal: 80%
-- Functional Test
-- Testing Framework:
-  - Android: JUnit, Espresso
-  - Backend, AI: pytest
-- Acceptance & Integration Testing
+- Framework:
+    - Android: JUnit, Espresso
+    - Backend + AI: Pytest
+
+### Acceptance Testing
+
 1. As an infrequent reader, I want to read a summary of the content in the book up to the part I read, so that I can recall what I read last time.
     - User Acceptance Criteria
         - (Given) The user already logged-in, have some books in “My Library”, and have read some parts of the book.
