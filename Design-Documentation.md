@@ -13,8 +13,7 @@ ver 1.0 2023-10-08 initial
 - Backend
     - FastAPI
 - AI Server
-    - GPT API / Meta LLaMA
-    - Transformer
+    - Generative Large Language Models
 
 ### Functionality and Requirements
 
