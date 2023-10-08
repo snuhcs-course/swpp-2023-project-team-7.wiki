@@ -1,4 +1,6 @@
-# Requirements and Specifications
+## Document Revision History
+
+ver 1.0 2023-10-08 initial
 
 ## Project abstract
 
@@ -92,6 +94,18 @@ Specifically in following cases
         - (When) the user opens a book
         - (Then) book is shown without missing pages or rendering issues.
     
+---
+
+## Nonfunctional Requirements
+
+- Summary / Quiz Generation Latency:
+    - When the user requests a summary / reuses the app after at least a single day, we must be able to provide a stream of the summary within 5 seconds.
+- Accessibility:
+    - Ease of single-handed use with smooth page transitions.
+    - Increase legibility in the context of a typical, modern day  Android smartphone.
+- Book access latency:
+    - When the user requests to read a book, the book must be  rendered within 1 second.
+
 ---
 
 ## UI Wireframe
