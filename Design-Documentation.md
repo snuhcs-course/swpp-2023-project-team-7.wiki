@@ -1,6 +1,9 @@
 ## Document Revision History
 
-ver 1.0 2023-10-08 initial
+| version | date | message |
+|---|---|---|
+| 1.0 | 2023-10-08 | initial |
+| 1.1 | 2023-10-12 | update API scheme |
 
 ## System Design
 
@@ -67,33 +70,35 @@ ver 1.0 2023-10-08 initial
 
 #### Backend & AI Server
 
+[API Docs](https://swpp.scripter36.com/docs)
+
 - User
     - /signin
         - Endpoint for sign in
         - Method: POST
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"email": "user email",
-            	"password": "user password",
+                "email": "user email",
+                "password": "user password",
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
@@ -102,28 +107,28 @@ ver 1.0 2023-10-08 initial
         - Method: POST
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"email": "user email",
-            	"username": "user name",
-            	"password": "user password",
+                "email": "user email",
+                "username": "user name",
+                "password": "user password",
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 201 Created
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
@@ -132,27 +137,27 @@ ver 1.0 2023-10-08 initial
         - Method: POST
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"email": "user email",
-            	"code": "verification code",
+                "email": "user email",
+                "code": "verification code",
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
@@ -161,26 +166,26 @@ ver 1.0 2023-10-08 initial
         - Method: POST
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"email": "user email"
+                "email": "user email"
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
@@ -189,26 +194,26 @@ ver 1.0 2023-10-08 initial
         - Method: POST
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"password": "user password",
+                "password": "user password",
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
@@ -217,26 +222,26 @@ ver 1.0 2023-10-08 initial
         - Method: PUT
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"password": "new password",
+                "password": "new password",
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
@@ -245,59 +250,57 @@ ver 1.0 2023-10-08 initial
         - Method: GET
         - Request:
             
-            ```json
+            ```javascript
             {}
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {
-                	"email": "user email",
-                	"username": "user name",
-                	"profile_image": "user profile image url"
+                    "email": "user email",
+                    "username": "user name",
+                    "profile_image": "user profile image url"
                 }
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request
                 {
-                	"reason": "Fail reason"
+                    "reason": "Fail reason"
                 }
                 ```
                 
 - Book
-    - /book
+    - /book/{book_id}
         - Endpoint to load a book
         - Method: GET
         - Request:
             
-            ```json
-            {
-            	"book_id": "book id"
-            }
+            ```javascript
+            {}
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {
-                	"title": "book title",
-                	"author": "book author",
-                	"cover_image": "book cover image url (optional)",
-                	"content": "..."
+                    "title": "book title",
+                    "author": "book author",
+                    "cover_image": "book cover image url (optional)",
+                    "content": "..."
                 }
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 404 Not Found
                 // or 401 Unauthorized
                 ```
@@ -307,27 +310,122 @@ ver 1.0 2023-10-08 initial
         - Method: GET
         - Request:
             
-            ```json
+            ```javascript
+            {}
+            ```
+            
+        - Response:
+            - Success:
+                
+                ```javascript
+                // 200 OK
+                [{
+                    "title": "book title",
+                    "author": "book author",
+                    "cover_image": "book cover image url (optional)"
+                }]
+                ```
+                
+            - Failure:
+                
+                ```javascript
+                // 401 Unauthorized
+                ```
+
+    - /book/{book_id}/progress
+        - Endpoint to update book progress (on Activity `onPaused`, or viewer closed)
+        - Method: POST
+        - Request:
+            
+            ```javascript
             {
-            	"user_id": "user_id"
+                "book_id": "book id",
+                "progress": 0.85 // progress in 0~1
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
-                [{
-                	"title": "book title",
-                	"author": "book author",
-                	"cover_image": "book cover image url (optional)"
-                }]
+                {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
+                // 404 Not Found
+                // or 401 Unauthorized
+                ```
+
+    - /book/add
+        - Endpoint to add a new book
+        - Method: POST
+        - Request:
+            
+            ```javascript
+            {
+                "id": "book id",
+                "title": "book title",
+                "author": "book author",
+                "cover_image": "book cover image url (optional)"
+            }
+            ```
+            
+        - Response:
+            - Success:
+                
+                ```javascript
+                // 200 OK
+                {}
+                ```
+                
+            - Failure:
+                
+                ```javascript
+                // 404 Not Found
+                // or 401 Unauthorized
+                ```
+
+    - /book/image/upload
+        - Endpoint to upload book cover image
+        - Method: POST
+        - Request: `file = [image_file]` (multipart/form-data)
+            
+        - Response:
+            - Success:
+                
+                ```javascript
+                // 200 OK
+                {
+                    "url": "uploaded image url"
+                }
+                ```
+                
+            - Failure:
+                
+                ```javascript
+                // 400 Bad Request
+                // 401 Unauthorized
+                ```
+                
+    - /book/image/{image_id}
+        - Endpoint to load book image
+        - Method: GET
+        - Request:
+            
+            ```javascript
+            {}
+            ```
+            
+        - Response:
+            - Success: image file
+                
+            - Failure:
+                
+                ```javascript
+                // 404 Not Found
                 // 401 Unauthorized
                 ```
                 
@@ -337,26 +435,26 @@ ver 1.0 2023-10-08 initial
         - Method: GET
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"book_id": "book id",
-            	"progress": 0.85 // progress in 0~1
+                "book_id": "book id",
+                "progress": 0.85 // progress in 0~1
             }
             ```
             
         - Response:
             - Success:
                 
-                ```jsx
+                ```javascript
                 // 200 OK
                 {
-                	"summary_content": "Summary of depicted range",
+                    "summary_content": "Summary of depicted range",
                 }
                 ```
                 
             - Failure:
                 
-                ```jsx
+                ```javascript
                 // 400 Bad Request: book id not found, progress invalid
                 // or 401 Unauthorized: not signed in
                 ```
@@ -366,26 +464,26 @@ ver 1.0 2023-10-08 initial
         - Method: GET
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"book_id": "book id",
-            	"progress": 0.85 // progress in 0~1
+                "book_id": "book id",
+                "progress": 0.85 // progress in 0~1
             }
             ```
             
         - Response:
             - Success:
                 
-                ```jsx
+                ```javascript
                 // 200 OK
                 {
-                	"quiz_list": [{"id": "quiz id", "question": "question 1", "answer": "answer 1"}, ...]
+                    "quiz_list": [{"id": "quiz id", "question": "question 1", "answer": "answer 1"}, ...]
                 }
                 ```
                 
             - Failure:
                 
-                ```jsx
+                ```javascript
                 // 400 Bad Request: book id not found, progress invalid
                 // or 401 Unauthorized: not signed in
                 ```
@@ -395,24 +493,24 @@ ver 1.0 2023-10-08 initial
         - Method: POST
         - Request:
             
-            ```json
+            ```javascript
             {
-            	"quiz_id": "quiz id",
-            	"reason": "report reason"
+                "quiz_id": "quiz id",
+                "reason": "report reason"
             }
             ```
             
         - Response:
             - Success:
                 
-                ```json
+                ```javascript
                 // 200 OK
                 {}
                 ```
                 
             - Failure:
                 
-                ```json
+                ```javascript
                 // 400 Bad Request: quiz id not found
                 // or 401 Unauthorized: not signed in
                 ```
