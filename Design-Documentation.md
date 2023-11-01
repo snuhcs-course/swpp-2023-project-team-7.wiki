@@ -47,7 +47,7 @@
 
 #### DB Scheme
 
-![db_scheme](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/8146fc8b-e1ab-4134-b11e-fe98b9cca413)
+![DB Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/1d3240ee-e46f-4eb8-bf2d-3d1724330a0a)
 
 ### Implementation Details
 
