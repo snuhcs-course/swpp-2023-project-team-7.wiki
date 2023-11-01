@@ -4,6 +4,7 @@
 |---|---|---|
 | 1.0 | 2023-10-08 | initial |
 | 1.1 | 2023-10-12 | update API scheme |
+| 1.2 | 2023-11-01 | update project name |
 
 ## System Design
 
