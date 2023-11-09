@@ -4,6 +4,8 @@
 |---|---|---|
 | 1.0 | 2023-10-08 | initial |
 | 1.1 | 2023-11-09 | update UI Wireframe |
+| 1.2 | 2023-11-09 | update user stories |
+
 
 ## Project abstract
 
@@ -91,12 +93,12 @@ Specifically in following cases
         - (Given) a reader with bad eyesight that wishes to read their text file in a certain font with a larger text size,
         - (When) the user clicks setting button and changes the font size
         - (Then) the book is shown with larger font
-5. As a reader on public transport, I want to read an e-book on an application, so that I can read books on the go.
+5. As a reader using public transport, I want to an application that is convenient to use while maintaining a similar experience to reading from paper.
     - User Acceptance Criteria
-        - (Given) The user already logged-in, have some books in “My Library”
-        - (When) the user opens a book
-        - (Then) book is shown without missing pages or rendering issues.
-    
+        - (Given) that the user has an account and is logged in, with books already uploaded to “My Library”.
+        - (When) the reader reopens an unfinished book,
+        - (Then) the book is opened from the page where the reader last left off. Through an intuitive overlay, they can quickly navigate through the pages just like with paper books.
+
 ---
 
 ## Nonfunctional Requirements
