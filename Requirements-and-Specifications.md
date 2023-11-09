@@ -1,6 +1,9 @@
 ## Document Revision History
 
-ver 1.0 2023-10-08 initial
+| version | date | message |
+|---|---|---|
+| 1.0 | 2023-10-08 | initial |
+| 1.1 | 2023-11-09 | update UI Wireframe |
 
 ## Project abstract
 
@@ -112,4 +115,4 @@ Specifically in following cases
 
 https://www.figma.com/file/VpLmcg6DSI7zAeUitXVikQ/SHA-Reader-UI-Design?type=design&node-id=54496%3A327&mode=design&t=TRKGhEf1leu67oG9-1
 
-![Wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/51dfb057-673f-44ef-be1b-ea75f6e3ef94)
+![Wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/86567920/9bff32ca-5838-4f60-b97b-b60b4185568f)
