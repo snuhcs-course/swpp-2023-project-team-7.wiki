@@ -5,17 +5,18 @@
 | 1.0 | 2023-10-08 | initial |
 | 1.1 | 2023-11-09 | update UI Wireframe |
 | 1.2 | 2023-11-09 | update user stories |
+| 1.2 | 2023-11-14 | update new application name |
 
 
 ## Project abstract
 
-**SHAReader** is an eBook reader application that provide reading assistant services. It is not easy for people to read whole book at once or have perfect understanding on the book they read. Also non-native speakers may suffer from reading English books itself. Using SHAReader, the BookAssistant application, readers can enhance their understanding and easily recall the story they read. In addition to appealing viewer design for comfortable reading, SHAReader supports additional **personalized features** that help readers. **1) Summary** is generated up to the page where the reader stopped in their latest reading. It enables readers to read the story continuously and better understand the previous story. **2) Quizzes** are optional feature for those who want to check their understandings. It is generated based on the range the user already read and the answer is also provided. The goal of our service “SHAReader” is to support English book readers and make more convenient reading environments with these features.
+**Readability** is an eBook reader application that provide reading assistant services. It is not easy for people to read whole book at once or have perfect understanding on the book they read. Also non-native speakers may suffer from reading English books itself. Using Readability, the BookAssistant application, readers can enhance their understanding and easily recall the story they read. In addition to appealing viewer design for comfortable reading, Readability supports additional **personalized features** that help readers. **1) Summary** is generated up to the page where the reader stopped in their latest reading. It enables readers to read the story continuously and better understand the previous story. **2) Quizzes** are optional feature for those who want to check their understandings. It is generated based on the range the user already read and the answer is also provided. The goal of our service “Readability” is to support English book readers and make more convenient reading environments with these features.
 
 ## Customers
 
 ### General
 
-SHA reader targets English book readers who have difficulties in reading or need assistances.
+Readability targets English book readers who have difficulties in reading or need assistances.
 
 ### Specific
 
@@ -42,11 +43,11 @@ Specifically in following cases
     
 2. Versatility
     
-    SHAReader primarily works as an e-book reader, but the services of this application can be utilized in various ways. Basically the summary helps individual readers for enhancing their reading skills. Additionally our services can be used in educational purpose. Teachers or parents can use our application to check children’s understanding through quizzes and encourage learning by gradually increasing the difficulty. Moreover, our summary & quiz can be used in many other fields with less restriction. 
+    Readability primarily works as an e-book reader, but the services of this application can be utilized in various ways. Basically the summary helps individual readers for enhancing their reading skills. Additionally our services can be used in educational purpose. Teachers or parents can use our application to check children’s understanding through quizzes and encourage learning by gradually increasing the difficulty. Moreover, our summary & quiz can be used in many other fields with less restriction. 
     
 3. Easy , Fast Upload
     
-    In SHAReader, it is easy for users to upload new contents they want to read through our viewer. Users can add new book by uploading files without any waiting or complex procedures and features for summary, quiz generation is immediately available since it is automatically generated via LLMs.  
+    In Readability, it is easy for users to upload new contents they want to read through our viewer. Users can add new book by uploading files without any waiting or complex procedures and features for summary, quiz generation is immediately available since it is automatically generated via LLMs.  
     
 
 ---
@@ -60,7 +61,7 @@ Specifically in following cases
 | Primary Actor | A person who wants to use an E-Reader from a book as a text file. |
 | Scope | E-Book Viewer |
 | Level | User |
-| Precondition | The user has a book in a text file format and has a SHA-reader account. |
+| Precondition | The user has a book in a text file format and has a Readability account. |
 | Success End | The user is able to read their book from start to finish without any missing pages, without font breaking, UI issues, etc. |
 | Failure End | The user encounters issues with font and the viewer fails to display several pages. |
 | Trigger | The user |
