@@ -5,7 +5,7 @@
 | 1.0 | 2023-10-08 | initial |
 | 1.1 | 2023-11-09 | update UI Wireframe |
 | 1.2 | 2023-11-09 | update user stories |
-| 1.2 | 2023-11-14 | update new application name |
+| 1.3 | 2023-11-14 | update new application name |
 
 
 ## Project abstract
