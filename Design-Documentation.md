@@ -6,6 +6,7 @@
 | 1.1 | 2023-10-12 | update API scheme |
 | 1.2 | 2023-11-01 | update project name |
 | 1.3 | 2023-11-01 | update DB diagram |
+| 1.4 | 2023-11-24 | update frontend class diagram |
 
 ## System Design
 
@@ -40,7 +41,7 @@
 
 #### Frontend
 
-![Frontend_Class_Diagram drawio](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/a63d5465-c8c2-4c01-90bb-b21e4c824eb6)
+![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/e613163c-2391-48eb-9675-d5d483bd2eca)
 
 #### Backend
 
