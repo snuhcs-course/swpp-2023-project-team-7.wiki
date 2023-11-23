@@ -6,6 +6,7 @@
 | 1.1 | 2023-11-09 | update UI Wireframe |
 | 1.2 | 2023-11-09 | update user stories |
 | 1.3 | 2023-11-14 | update new application name |
+| 1.4 | 2023-11-23 | update UI Wireframe |
 
 
 ## Project abstract
@@ -117,5 +118,6 @@ Specifically in following cases
 ## UI Wireframe
 
 https://www.figma.com/file/VpLmcg6DSI7zAeUitXVikQ/SHA-Reader-UI-Design?type=design&node-id=54496%3A327&mode=design&t=TRKGhEf1leu67oG9-1
+<img width="4094" alt="Wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/7ed72a4c-d81c-49e1-addd-8a89ac4ef00d">
 
-![Wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/86567920/9bff32ca-5838-4f60-b97b-b60b4185568f)
+
