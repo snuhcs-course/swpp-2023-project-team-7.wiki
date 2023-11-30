@@ -118,6 +118,7 @@ Specifically in following cases
 ## UI Wireframe
 
 https://www.figma.com/file/VpLmcg6DSI7zAeUitXVikQ/SHA-Reader-UI-Design?type=design&node-id=54496%3A327&mode=design&t=TRKGhEf1leu67oG9-1
-<img width="4094" alt="Wireframe" src="https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/7ed72a4c-d81c-49e1-addd-8a89ac4ef00d">
+![Wireframe](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/d383759f-e6d9-4785-9ab1-3e14b8414ba7)
+
 
 
