@@ -7,26 +7,27 @@
 | 1.2 | 2023-11-01 | update project name |
 | 1.3 | 2023-11-01 | update DB diagram |
 | 1.4 | 2023-11-24 | update frontend class diagram |
+| 1.5 | 2023-12-03 | update system architecture, frontend class diagram |
 
 ## System Design
 
 ### System Architecture
 
-![SysArch 001](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/ec4b9c98-1102-4b0d-825b-164f7f147533)
+![system_architecture](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/0e1b5053-3653-43e4-a104-73ab29c66a26)
 
 - Frontend
-    - Android(kotlin)
+    - Jetpack Compose with Retrofit, Room and Hilt
 - Backend
-    - FastAPI
+    - FastAPI and MySQL
 - AI Server
-    - Generative Large Language Models
+    - OpenAPI GPT API
 
 #### Functionality and Requirements
 
 1. Basic Viewer
-    - work like a standard e-book
-    - with page animation
-    - saves reading progress
+    - works like a standard e-book reader with page animation
+    - saves reading progress in server
+    - users can upload their own txt file
 2. Summary Page
     - utilize LLM
     - shows summary about the past story
@@ -34,14 +35,14 @@
     - to test the comprehension of the reader
     - provides the correct answer
 4. Personal Pages
-    - Login, Register
+    - Sign in, Sign out
     - Setting: Font, Line weight, etc.
 
 ### Class Diagrams and Data Models
 
 #### Frontend
 
-![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/e613163c-2391-48eb-9675-d5d483bd2eca)
+![frontend_class_diagram](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/76b84fae-98ed-45f4-9e94-235f462c71c8)
 
 #### Backend
 
@@ -60,15 +61,16 @@
     - Add new book
 - Book Viewer Page
     - Page control
-    - Overlay: Book Title, Progress
+    - Overlay: Book Title, Progress, AI Buttons
 - Summary Page
-    - Button for summary generation
+    - Summary streaming
 - Quiz Page
-    - Button for quiz generation
     - Taking Quiz
-    - Button for answer
-- My Page
+    - Swipeable blind for answer
+    - button to navigate next / prev quiz
+- Settings
     - Account Managing
+    - Viewer Settings
 - Onboarding Page
     - Description of our app
 
