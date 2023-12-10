@@ -8,7 +8,7 @@
 | 1.3 | 2023-11-01 | update DB diagram |
 | 1.4 | 2023-11-24 | update frontend class diagram |
 | 1.5 | 2023-12-03 | update system architecture, frontend class diagram |
-| 1.6 | 2023-12-010 | update backend class diagram, DB scheme |
+| 1.6 | 2023-12-10 | update backend class diagram, DB scheme |
 
 ## System Design
 
