@@ -50,7 +50,8 @@
 
 #### DB Scheme
 
-![DB Diagram](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/1d3240ee-e46f-4eb8-bf2d-3d1724330a0a)
+![SHA-Reader DB Diadata_image_svg+xml;base64,PHN2ZyB3aWR0aD0iMjgiIGhlaWdodD0iMjgiIHZpZXdCb3g9IjAgMCAxNTUgMTU1IiBmaWxsPSJub25lIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9 (1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/7d5db163-0c19-49b1-a5ca-94b9fed0852b)
+
 
 ### Implementation Details
 
