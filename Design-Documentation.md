@@ -9,6 +9,7 @@
 | 1.4 | 2023-11-24 | update frontend class diagram |
 | 1.5 | 2023-12-03 | update system architecture, frontend class diagram |
 | 1.6 | 2023-12-10 | update backend class diagram, DB scheme |
+| 1.7 | 2023-12-10 | add testing |
 
 ## System Design
 
@@ -524,15 +525,48 @@
                 ```
                 
 
-## Testing Plan
+## Testing
 
-### Unit Testing & Integration Testing
-
-- Test Driven Development w/ Unit Tests.
+- Development w/ Unit Tests.
     - Coverage Goal: 80%
 - Framework:
-    - Android: JUnit, Espresso
+    - Frontend: JUnit, Espresso, mockk
     - Backend + AI: Pytest
+
+### Frontend Unit Test
+![image](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/21020604/2673612d-b6d2-4227-91d9-f5038b53b617)
+
+- We tried to test all methods in data layer of application. (Repositories and DataSources)
+    - As each class retrieves dependency by DI, we injected mocked instance and tested whether the class correctly calls the dependent instance's method and returns correct result.
+- Since UI layers are hard to be tested with unit test, they are tested by instrument test described below.
+
+### Backend Unit Test
+- Client
+    - Functions to Test
+        - refresh_access_token: refreshes a user’s expired access token using the user’s refresh token. fails when an expired refresh token is given.
+        - login: returns a user’s new refresh and access token. fails when an invalid email password pair is given
+- Summary
+    - Functions to Test
+        - find_leaf_summary: finds the leaf summary that contains the given word index.
+        - find_included_summaries: find all the summaries that should be included in the final summary.
+        - split_list: given a list of texts, split them into a list of lists with 2 or 3 summaries, depending on whether we have an odd or even number of split texts.
+        - get_number_of_inferences: correctly calculate the total number of inferences to be run to prepare the intermediate summary.
+
+### Integration Test
+
+All integration tests are performed on the instrumentTest on android. Since it injects touch and keyboard event, it can test whether the user can actually use our service.
+- Authentication
+    - Every fields and views are tested with simple touch & keyboard test injection.
+    - signIn: sign in with the existing account, from the IntroView.
+    - signUp: sign up with not existing account, from the IntroView. It also tests the validation of textField.
+- BookList / AddBook
+    - AddBook: upload book to Database, and check if the book is actually uploaded by downloding the book content text file and cover image file and comparing them. It compares image by calculating the distance between original and downloaded bitmap.
+    - All other simple buttons are tested with touch injection. Only add book view could not tested, since it calls system UI to select text file and image file.
+- Viewer
+    - Every actions to change page (touch, swipe) is tested with touch event injection.
+    - Every page navigations and buttons are tested with touch event injection.
+- Settings
+    - Every actions and navigations are tested as long as possible.
 
 ### Acceptance Testing
 
