@@ -8,6 +8,7 @@
 | 1.3 | 2023-11-01 | update DB diagram |
 | 1.4 | 2023-11-24 | update frontend class diagram |
 | 1.5 | 2023-12-03 | update system architecture, frontend class diagram |
+| 1.6 | 2023-12-010 | update backend class diagram, DB scheme |
 
 ## System Design
 
@@ -46,7 +47,7 @@
 
 #### Backend
 
-![Backend_Class_Diagram drawio_(1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/d88f050e-4518-4428-ac36-72acf7de9069)
+![Backend_Class_Diagram drawio_(1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/aabaf524-33cd-4180-9d9b-b058329286ca)
 
 #### DB Scheme
 
