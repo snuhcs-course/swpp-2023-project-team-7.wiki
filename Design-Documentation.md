@@ -47,7 +47,7 @@
 
 #### Backend
 
-![Backend_Class_Diagram drawio_(1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/aabaf524-33cd-4180-9d9b-b058329286ca)
+![Backend_Class_Diagram drawio_(1)](https://github.com/snuhcs-course/swpp-2023-project-team-7/assets/66914992/3add6cb5-d587-4014-a2df-75862cf0b6bf)
 
 #### DB Scheme
 
